@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-gem "metanorma-cli", github: "metanorma/metanorma-cli", branch: "main"
+gem "metanorma-cli"
 # The CLI aggregate resolves its flavor deps from rubygems, where the
 # newest STABLE releases still subclass the removed Relaton::Render::Parse
 # relaton 3.1.1: the single-gem line; relaton-cli/render/bib retired.
