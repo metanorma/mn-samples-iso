@@ -28,7 +28,7 @@
 :vote-started-date: 2023-02-19
 :vote-ended-date: 2023-05-13
 :mn-document-class: iso
-:mn-output-extensions: xml,html,doc,html_alt,pdf,rxl
+:mn-output-extensions: xml,html,doc,pdf,rxl
 :local-cache-only:
 
 include::sections-en/00-foreword.adoc[]
