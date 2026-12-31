@@ -29,10 +29,10 @@ jobs:
           submodules: true
 
       - name: Setup Metanorma toolchain
-        uses: actions-mn/setup@main
+        uses: actions-mn/setup@v1
 
       - name: Metanorma generate site
-        uses: actions-mn/build-and-publish@main
+        uses: actions-mn/build-and-publish@v1
         with:
           agree-to-terms: true
           destination: artifact

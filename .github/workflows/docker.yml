@@ -30,14 +30,14 @@ jobs:
           submodules: true
 
       - name: Setup Flavor
-        uses: actions-mn/setup-flavors@main
+        uses: actions-mn/setup-flavors@v1
         with:
           extra-flavors: 
           github-packages-token: ${{ secrets.METANORMA_CI_PAT_TOKEN }}
           use-bundler: true
 
       - name: Metanorma generate site
-        uses: actions-mn/build-and-publish@main
+        uses: actions-mn/build-and-publish@v1
         with:
           agree-to-terms: true
           destination: artifact
